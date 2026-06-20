@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>El Juego de Nuestro Amor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- audio: CAMBIAR POR MUSICA REAL -->
+<audio id="bgMusic" loop preload="auto" src="music/AmorGia.mp3"></audio>
+<audio id="sfxHeart" preload="none"><source src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_bb630cc098.mp3" type="audio/mpeg"></audio>
+<audio id="sfxClick" preload="none"><source src="https://cdn.pixabay.com/download/audio/2022/03/10/audio_1f1c910b9c.mp3" type="audio/mpeg"></audio>
+
+<div id="bgStars" class="bg-stars" aria-hidden="true"></div>
+<div id="particles" class="particles-layer" aria-hidden="true"></div>
+
+<button id="musicBtn" class="music-toggle" aria-label="Música">🔇</button>
+<button id="resetBtn" class="reset-toggle" aria-label="Reiniciar progreso">↺</button>
+
+<div id="hudBar" class="hud-bar hidden">
+  <div class="hud-love">
+    <span class="hud-icon">💗</span>
+    <span id="loveCount">0</span>
+    <span class="hud-label">Amor acumulado</span>
+  </div>
+  <button id="hudHome" class="hud-home" aria-label="Volver al mapa">🗺️</button>
+</div>
+
+<main id="app" class="app-root"></main>
+
+<template id="tpl-progressbar">
+  <div class="progress-track"><div class="progress-fill"></div></div>
+</template>
+
+<script src="modules/state.js"></script>
+<script src="modules/ui.js"></script>
+<script src="modules/hub.js"></script>
+<script src="modules/memories.js"></script>
+<script src="modules/games.js"></script>
+<script src="modules/quiz.js"></script>
+<script src="modules/letters.js"></script>
+<script src="modules/ending.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
